@@ -1,0 +1,32 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Chatico" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/md_theme_primary</item>
+        <item name="colorPrimaryVariant">@color/md_theme_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_onPrimary</item>
+        <item name="colorSecondary">@color/md_theme_secondary</item>
+        <item name="android:textColor">@color/md_text_primary</item>
+        <item name="android:windowBackground">@color/md_theme_background</item>
+        <item name="materialButtonStyle">@style/Widget.Chatico.Button</item>
+        <item name="toolbarStyle">@style/Widget.Chatico.Toolbar</item>
+    </style>
+
+
+    <style name="Widget.Chatico.Toolbar" parent="Widget.MaterialComponents.Toolbar">
+        <item name="android:background">@color/md_theme_surface</item>
+        <item name="titleTextColor">@color/md_text_primary</item>
+        <item name="subtitleTextColor">@color/md_text_secondary</item>
+        <item name="android:elevation">4dp</item>
+    </style>
+
+
+    <style name="Widget.Chatico.Button" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/md_theme_primary</item>
+        <item name="android:textColor">@color/md_theme_onPrimary</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+
+
+    <style name="TextAppearance.Chatico.Title" parent="TextAppearance.MaterialComponents.Headline6" />
+    <style name="TextAppearance.Chatico.Body" parent="TextAppearance.MaterialComponents.Body2" />
+    <style name="TextAppearance.Chatico.Caption" parent="TextAppearance.MaterialComponents.Caption" />
+</resources>
